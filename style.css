@@ -1,0 +1,35 @@
+
+body {
+    background-color: #eeeeff;
+    color: #222244;
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    color: #484880;
+    text-align: center;
+}
+
+h3 {
+    color: #5555aa;
+}
+
+h2 {
+    color: #484880;
+    background-color: #d6d6f5;
+    padding: 8px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+li {
+    margin: 8px;
+}
+
+hr {
+    border: 1px solid #aaaadd;
+}
