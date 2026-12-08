@@ -12,7 +12,7 @@ h1 {
 }
 
 .profile-photo {
-    display: block;
+    display: center;
     width: 180px;
     max-width: 40%;
     height: 180px;
