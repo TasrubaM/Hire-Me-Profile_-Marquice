@@ -13,9 +13,9 @@ h1 {
 
 .profile-photo {
     display: center;
-    width: 180px;
+    width: 150px;
     max-width: 40%;
-    height: 180px;
+    height: 150px;
     margin: 16px auto 20px;
     object-fit: cover;
     border-radius: 12px;
